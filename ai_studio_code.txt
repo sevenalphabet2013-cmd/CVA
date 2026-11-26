@@ -1,0 +1,17 @@
+{
+  "id": "./",
+  "name": "Kia Academy CVA Workspace",
+  "short_name": "CVA Workspace",
+  "description": "SCA Coffee Value Assessment forms for Kia Academy.",
+  "lang": "en",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#ffffff",
+  "theme_color": "#ffffff",
+  "icons": [
+    { "src": "./icons/cva-192.png", "type": "image/png", "sizes": "192x192", "purpose": "any" },
+    { "src": "./icons/cva-512.png", "type": "image/png", "sizes": "512x512", "purpose": "any" },
+    { "src": "./icons/cva-maskable.png", "type": "image/png", "sizes": "512x512", "purpose": "maskable" }
+  ]
+}
